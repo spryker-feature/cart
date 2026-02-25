@@ -8,7 +8,7 @@
     "require": {
         "php": ">=8.2",
         "spryker-shop/cart-note-widget": "^1.6.0",
-        "spryker-shop/cart-page": "^3.56.0",
+        "spryker-shop/cart-page": "^3.57.0",
         "spryker/calculation": "^4.14.0",
         "spryker/cart": "^7.16.0",
         "spryker/cart-note": "^1.4.0",
@@ -17,7 +17,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202512.x-dev"
+            "dev-master": "202602.x-dev"
         }
     }
 }
