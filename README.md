@@ -19,4 +19,4 @@ composer require spryker-feature/cart
 - [CartsRestApi ^5.29.0](https://github.com/spryker/carts-rest-api) (Legacy Glue)
 - [CartsRestApiExtension](https://github.com/spryker/carts-rest-api-extension) (Extension)
 - [DiscountCalculationConnector ^5.4.0](https://github.com/spryker/discount-calculation-connector) (Connector)
-- [PriceCartConnector ^6.13.0](https://github.com/spryker/price-cart-connector) (Connector)
+- [PriceCartConnector ^6.14.0](https://github.com/spryker/price-cart-connector) (Connector)
