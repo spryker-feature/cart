@@ -7,17 +7,17 @@
     "prefer-stable": true,
     "require": {
         "php": ">=8.2",
-        "spryker-shop/cart-note-widget": "^1.6.0",
-        "spryker-shop/cart-page": "^3.59.0",
+        "spryker-shop/cart-note-widget": "^1.7.0",
+        "spryker-shop/cart-page": "^3.62.0",
         "spryker/calculation": "^4.14.0",
-        "spryker/cart": "^7.17.0",
+        "spryker/cart": "^7.18.0",
         "spryker/cart-note": "^1.4.0",
         "spryker/cart-variant": "^2.1.0",
         "spryker/persistent-cart": "^3.14.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202606.x-dev"
+            "dev-master": "202608.x-dev"
         }
     }
 }
